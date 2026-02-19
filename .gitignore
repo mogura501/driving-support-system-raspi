@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 仮想環境
+venv/
+.venv/
+env/
+
+# 実行時に生成されるファイル
+calibration_data.json
+sounds/*.wav
+
+# モデルファイル（セットアップスクリプトでダウンロード）
+models/face_landmarker.task
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+*.mp3
